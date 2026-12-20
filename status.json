@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-19T22:25:01Z",
-  "updated_local": "2026-12-19T22:25",
+  "updated_utc": "2026-12-20T01:15:38Z",
+  "updated_local": "2026-12-20T01:15",
   "obs": {
     "ok": true,
     "rate_now_mmh": 0.0,
@@ -16,15 +16,15 @@
       "rain_near": 0,
       "rain_heavy_near": 0
     },
-    "rain_image_utc": "2026-12-19T22:00Z",
-    "lightning_image_utc": "2026-12-19T22:10Z",
-    "rain_age_min": 24,
-    "lightning_age_min": 14,
+    "rain_image_utc": "2026-12-20T00:50Z",
+    "lightning_image_utc": "2026-12-20T01:00Z",
+    "rain_age_min": 25,
+    "lightning_age_min": 15,
     "failed_requests": 0,
     "source": "EUMETSAT Meteosat MTG (H SAF H40B, Lightning Imager) via EUMETView"
   },
   "forecast": {
-    "fetched_local": "2026-12-19T22:25",
+    "fetched_local": "2026-12-20T01:15",
     "max_1h": {
       "mm": 0.6,
       "start": "2026-12-19T19:00"
@@ -39,12 +39,12 @@
     },
     "max_24h": {
       "mm": 2.8,
-      "start": "2026-12-19T16:00"
+      "start": "2026-12-19T19:00"
     },
     "model": "ecmwf_ifs025",
     "point": "Amont nord-est",
     "models_total": 4,
-    "gust_max_kmh": 47,
+    "gust_max_kmh": 44,
     "gust_when": "2026-12-21T13:00",
     "source": "Open-Meteo : prévision modélisée horaire, pas une mesure"
   },
