@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-29T08:51:44Z",
-  "updated_local": "2026-12-29T08:51",
+  "updated_utc": "2026-12-29T16:54:15Z",
+  "updated_local": "2026-12-29T16:54",
   "obs": {
     "ok": true,
     "rate_now_mmh": 0.0,
@@ -16,36 +16,36 @@
       "rain_near": 0,
       "rain_heavy_near": 0
     },
-    "rain_image_utc": "2026-12-29T08:20Z",
-    "lightning_image_utc": "2026-12-29T08:35Z",
-    "rain_age_min": 31,
-    "lightning_age_min": 16,
+    "rain_image_utc": "2026-12-29T16:30Z",
+    "lightning_image_utc": "2026-12-29T16:40Z",
+    "rain_age_min": 24,
+    "lightning_age_min": 14,
     "failed_requests": 0,
     "source": "EUMETSAT Meteosat MTG (H SAF H40B, Lightning Imager) via EUMETView"
   },
   "forecast": {
-    "fetched_local": "2026-12-29T08:51",
+    "fetched_local": "2026-12-29T16:54",
     "max_1h": {
       "mm": 0.0,
-      "start": "2026-12-30T16:00"
+      "start": "2026-12-30T19:00"
     },
     "max_3h": {
       "mm": 0.1,
-      "start": "2026-12-30T16:00"
+      "start": "2026-12-30T19:00"
     },
     "max_6h": {
-      "mm": 0.1,
-      "start": "2026-12-30T13:00"
+      "mm": 0.2,
+      "start": "2026-12-31T01:00"
     },
     "max_24h": {
-      "mm": 0.1,
-      "start": "2026-12-29T19:00"
+      "mm": 0.3,
+      "start": "2026-12-30T07:00"
     },
     "model": "ecmwf_ifs025",
     "point": "Bab Chaaba (aval)",
     "models_total": 4,
-    "gust_max_kmh": 26,
-    "gust_when": "2026-12-30T15:00",
+    "gust_max_kmh": 31,
+    "gust_when": "2026-12-31T15:00",
     "source": "Open-Meteo : prévision modélisée horaire, pas une mesure"
   },
   "official": [],
